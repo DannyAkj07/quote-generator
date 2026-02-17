@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background: url(./smallbookshelf.jpg) no-repeat center center/ cover;
+}
+
+.container {
+    max-width: 600px;
+    height: 500px;
+
+}
+
+.header {
+    color: #fff;
+    background-color: #262626;
+    margin: 20px auto;
+    padding: 5px;
+    width: 80%;
+    font-size: 18px;
+    border: solid 2px #fff;
+    border-radius: 5px;
+}
+
+.main_content {
+    width: 100%;
+
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 50px 40px;
+    box-shadow: 0 0 10px #262626;
+}
+
+.quote {
+    font-size: 30px;
+    line-height: 1.5;
+}
+
+.person {
+    font-size: 30px;
+    margin-top: 20px;
+    color: red;
+    text-transform: uppercase;
+}
+
+#quote_btn {
+    padding: 10px 15px;
+    font-size: 18px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: #262626;
+    color: #fff;
+}
+
+#quote_btn:active {
+    background-color: lightblue;
+}
+
+#quote_btn:hover {
+    cursor: pointer;
+}
